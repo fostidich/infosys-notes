@@ -1,0 +1,22 @@
+# Editors
+.vscode
+.idea
+.vim
+
+# Misc
+.DS_Store
+_typos.toml
+
+# Secrets
+.env
+*.pem
+
+# Dev
+*.local
+*.out
+.cache
+
+# Python
+.venv
+venv
+

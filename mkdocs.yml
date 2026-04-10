@@ -1,0 +1,46 @@
+site_name: Technologies for information systems
+repo_url: https://codeberg.org/fostidich/infosys-tech
+repo_name: fostidich/infosys-tech
+theme:
+  name: material
+  favicon: icon.png
+  logo: icon.png
+  icon:
+    repo: fontawesome/brands/git-alt
+  palette:
+    - scheme: default
+      primary: cyan
+      accent: cyan
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+    - scheme: slate
+      primary: cyan
+      accent: cyan
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+  font:
+    text: Ubuntu
+    code: Fira Code
+  features:
+    - navigation.top
+    - navigation.instant
+    - navigation.tracking
+    - navigation.footer
+    - navigation.expand
+    - content.code.copy
+markdown_extensions:
+  - admonition
+  - pymdownx.superfences
+  - pymdownx.snippets
+  - pymdownx.details
+nav:
+  - Introduction: index.md
+  - Data integration: data-integration.md
+  - Semi-structured data integration: semi-structured-data-integration.md
+  - Data quality: data-quality.md
+  - Data warehouses: data-warehouses.md
+  - Data lakes: data-lakes.md
+  - Big data integration: big-data-integration.md
+
