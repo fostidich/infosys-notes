@@ -8,7 +8,7 @@ Big data, in data integration, can be described with the following adjectives.
 - Volume: each data source can contain huge quantities of data
 - Velocity: data sources could be very dynamic, generating data at high rates
 - Variety: data can be very heterogeneous both at the schema level or at the
-    single entity
+    single entity type
 - Veracity: data sources can have different quality levels, such as coverage,
     accuracy or timeliness
 
@@ -27,7 +27,7 @@ The data integration process follows a set of steps.
 
 Integrated data can then live in a database in one of two ways.
 First, data can be merged in a new DB (**materialized DB**), in which ETL
-(extract, transform, load) operations can be actuated periodically, effectively
+(extract, transform, load) operations can be actuated periodically, typically
 making it a data warehouse.
 Otherwise, data might be kept at sources, and exchanged via a common frontend
 (virtual, **non-materialized DB**).
@@ -140,7 +140,7 @@ For example, if tokens are set to have length of 2, a string `abcd` will become
 a set `A = {#a, ab, bc, cd, d#}`
 Then a similarity function can be applied on such sets.
 The **Jaccard measure** is the ratio between the cardinalities of the
-intersection and the union: `J(A, B) = |A - B| / |A + B|`.
+intersection and the union: `J(A, B) = |A ∩ B| / |A ∪ B|`.
 
 A **phonetic similarity approach** calculates a code for each word based on its
 pronunciations, for then considering similar two words with same codes.
